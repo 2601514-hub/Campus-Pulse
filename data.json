@@ -1,36 +1,220 @@
 {
-    "buildings": [
-        {
-            "id": 1,
-            "name": "IT Building",
-            "latitude": 33.7148,
-            "longitude": 73.0254,
-            "description": "Sample information for the IT Building.",
-            "rooms": [
-                {"name": "Lab 101", "status": "Available"},
-                {"name": "Lab 102", "status": "Needs Attention"}
-            ]
-        },
-        {
-            "id": 2,
-            "name": "Main Block",
-            "latitude": 33.7154,
-            "longitude": 73.0262,
-            "description": "Sample information for the Main Block.",
-            "rooms": [
-                {"name": "Room 201", "status": "Occupied"},
-                {"name": "Room 202", "status": "Available"}
-            ]
-        },
-        {
-            "id": 3,
-            "name": "Library",
-            "latitude": 33.7141,
-            "longitude": 73.0268,
-            "description": "Sample information for the Library.",
-            "rooms": [
-                {"name": "Study Room 1", "status": "Available"}
-            ]
-        }
-    ]
+  "buildings": [
+    {
+      "id": 1,
+      "name": "NCSA",
+      "latitude": 33.7148,
+      "longitude": 73.0254,
+      "description": "National Centre for Artificial Intelligence. Room information is sample data.",
+      "rooms": [
+        {"name": "Lab 101", "status": "Available"},
+        {"name": "Lab 102", "status": "Occupied"},
+        {"name": "Lab 103", "status": "Needs Attention"},
+        {"name": "Lab 104", "status": "Available"},
+        {"name": "Lab 105", "status": "Occupied"},
+        {"name": "Lab 106", "status": "Available"},
+        {"name": "Lab 107", "status": "Occupied"},
+        {"name": "Lab 108", "status": "Needs Attention"},
+        {"name": "Lab 109", "status": "Available"},
+        {"name": "Lab 110", "status": "Occupied"},
+        {"name": "Lab 111", "status": "Available"},
+        {"name": "Lab 112", "status": "Occupied"},
+        {"name": "Lab 113", "status": "Needs Attention"},
+        {"name": "Lab 114", "status": "Available"},
+        {"name": "Lab 115", "status": "Occupied"}
+      ]
+    },
+    {
+      "id": 2,
+      "name": "A Block",
+      "latitude": 33.7154,
+      "longitude": 73.0262,
+      "description": "A Block, Air University. Room information is sample data.",
+      "rooms": [
+        {"name": "Room 101", "status": "Available"},
+        {"name": "Room 102", "status": "Occupied"},
+        {"name": "Room 103", "status": "Needs Attention"},
+        {"name": "Room 104", "status": "Available"},
+        {"name": "Room 105", "status": "Occupied"},
+        {"name": "Room 106", "status": "Available"},
+        {"name": "Room 107", "status": "Occupied"},
+        {"name": "Room 108", "status": "Needs Attention"},
+        {"name": "Room 109", "status": "Available"},
+        {"name": "Room 110", "status": "Occupied"},
+        {"name": "Room 111", "status": "Available"},
+        {"name": "Room 112", "status": "Occupied"},
+        {"name": "Room 113", "status": "Needs Attention"},
+        {"name": "Room 114", "status": "Available"},
+        {"name": "Room 115", "status": "Occupied"}
+      ]
+    },
+    {
+      "id": 3,
+      "name": "B Block",
+      "latitude": 33.7157,
+      "longitude": 73.0258,
+      "description": "B Block, Air University. Room information is sample data.",
+      "rooms": [
+        {"name": "Room 201", "status": "Available"},
+        {"name": "Room 202", "status": "Occupied"},
+        {"name": "Room 203", "status": "Needs Attention"},
+        {"name": "Room 204", "status": "Available"},
+        {"name": "Room 205", "status": "Occupied"},
+        {"name": "Room 206", "status": "Available"},
+        {"name": "Room 207", "status": "Occupied"},
+        {"name": "Room 208", "status": "Needs Attention"},
+        {"name": "Room 209", "status": "Available"},
+        {"name": "Room 210", "status": "Occupied"},
+        {"name": "Room 211", "status": "Available"},
+        {"name": "Room 212", "status": "Occupied"},
+        {"name": "Room 213", "status": "Needs Attention"},
+        {"name": "Room 214", "status": "Available"},
+        {"name": "Room 215", "status": "Occupied"}
+      ]
+    },
+    {
+      "id": 4,
+      "name": "C Block",
+      "latitude": 33.7151,
+      "longitude": 73.0265,
+      "description": "Faculty of Computing and Artificial Intelligence. Room information is sample data.",
+      "rooms": [
+        {"name": "Lab 301", "status": "Available"},
+        {"name": "Lab 302", "status": "Occupied"},
+        {"name": "Lab 303", "status": "Needs Attention"},
+        {"name": "Lab 304", "status": "Available"},
+        {"name": "Lab 305", "status": "Occupied"},
+        {"name": "Room 306", "status": "Available"},
+        {"name": "Room 307", "status": "Occupied"},
+        {"name": "Room 308", "status": "Needs Attention"},
+        {"name": "Room 309", "status": "Available"},
+        {"name": "Room 310", "status": "Occupied"},
+        {"name": "Lab 311", "status": "Available"},
+        {"name": "Lab 312", "status": "Occupied"},
+        {"name": "Lab 313", "status": "Needs Attention"},
+        {"name": "Room 314", "status": "Available"},
+        {"name": "Room 315", "status": "Occupied"}
+      ]
+    },
+    {
+      "id": 5,
+      "name": "FMC",
+      "latitude": 33.7145,
+      "longitude": 73.0270,
+      "description": "Fazaia Medical College. Room information is sample data.",
+      "rooms": [
+        {"name": "Room 401", "status": "Available"},
+        {"name": "Room 402", "status": "Occupied"},
+        {"name": "Room 403", "status": "Needs Attention"},
+        {"name": "Room 404", "status": "Available"},
+        {"name": "Room 405", "status": "Occupied"},
+        {"name": "Lab 406", "status": "Available"},
+        {"name": "Lab 407", "status": "Occupied"},
+        {"name": "Lab 408", "status": "Needs Attention"},
+        {"name": "Room 409", "status": "Available"},
+        {"name": "Room 410", "status": "Occupied"},
+        {"name": "Room 411", "status": "Available"},
+        {"name": "Room 412", "status": "Occupied"},
+        {"name": "Room 413", "status": "Needs Attention"},
+        {"name": "Room 414", "status": "Available"},
+        {"name": "Room 415", "status": "Occupied"}
+      ]
+    },
+    {
+      "id": 6,
+      "name": "IAA",
+      "latitude": 33.7159,
+      "longitude": 73.0267,
+      "description": "Institute of Avionics and Aeronautics. Room information is sample data.",
+      "rooms": [
+        {"name": "Room 501", "status": "Available"},
+        {"name": "Room 502", "status": "Occupied"},
+        {"name": "Room 503", "status": "Needs Attention"},
+        {"name": "Room 504", "status": "Available"},
+        {"name": "Room 505", "status": "Occupied"},
+        {"name": "Lab 506", "status": "Available"},
+        {"name": "Lab 507", "status": "Occupied"},
+        {"name": "Lab 508", "status": "Needs Attention"},
+        {"name": "Room 509", "status": "Available"},
+        {"name": "Room 510", "status": "Occupied"},
+        {"name": "Room 511", "status": "Available"},
+        {"name": "Room 512", "status": "Occupied"},
+        {"name": "Room 513", "status": "Needs Attention"},
+        {"name": "Room 514", "status": "Available"},
+        {"name": "Room 515", "status": "Occupied"}
+      ]
+    },
+    {
+      "id": 7,
+      "name": "LTC Block",
+      "latitude": 33.7142,
+      "longitude": 73.0259,
+      "description": "Language Training Centre. Room information is sample data.",
+      "rooms": [
+        {"name": "Room 601", "status": "Available"},
+        {"name": "Room 602", "status": "Occupied"},
+        {"name": "Room 603", "status": "Needs Attention"},
+        {"name": "Room 604", "status": "Available"},
+        {"name": "Room 605", "status": "Occupied"},
+        {"name": "Room 606", "status": "Available"},
+        {"name": "Room 607", "status": "Occupied"},
+        {"name": "Room 608", "status": "Needs Attention"},
+        {"name": "Room 609", "status": "Available"},
+        {"name": "Room 610", "status": "Occupied"},
+        {"name": "Room 611", "status": "Available"},
+        {"name": "Room 612", "status": "Occupied"},
+        {"name": "Room 613", "status": "Needs Attention"},
+        {"name": "Room 614", "status": "Available"},
+        {"name": "Room 615", "status": "Occupied"}
+      ]
+    },
+    {
+      "id": 8,
+      "name": "AUSOM",
+      "latitude": 33.7162,
+      "longitude": 73.0256,
+      "description": "Air University School of Management. Room information is sample data.",
+      "rooms": [
+        {"name": "Room 701", "status": "Available"},
+        {"name": "Room 702", "status": "Occupied"},
+        {"name": "Room 703", "status": "Needs Attention"},
+        {"name": "Room 704", "status": "Available"},
+        {"name": "Room 705", "status": "Occupied"},
+        {"name": "Room 706", "status": "Available"},
+        {"name": "Room 707", "status": "Occupied"},
+        {"name": "Room 708", "status": "Needs Attention"},
+        {"name": "Room 709", "status": "Available"},
+        {"name": "Room 710", "status": "Occupied"},
+        {"name": "Room 711", "status": "Available"},
+        {"name": "Room 712", "status": "Occupied"},
+        {"name": "Room 713", "status": "Needs Attention"},
+        {"name": "Room 714", "status": "Available"},
+        {"name": "Room 715", "status": "Occupied"}
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Library",
+      "latitude": 33.7141,
+      "longitude": 73.0268,
+      "description": "Air University Library. Room information is sample data.",
+      "rooms": [
+        {"name": "Study Room 101", "status": "Available"},
+        {"name": "Study Room 102", "status": "Occupied"},
+        {"name": "Study Room 103", "status": "Needs Attention"},
+        {"name": "Study Room 104", "status": "Available"},
+        {"name": "Study Room 105", "status": "Occupied"},
+        {"name": "Study Room 106", "status": "Available"},
+        {"name": "Study Room 107", "status": "Occupied"},
+        {"name": "Study Room 108", "status": "Needs Attention"},
+        {"name": "Study Room 109", "status": "Available"},
+        {"name": "Study Room 110", "status": "Occupied"},
+        {"name": "Study Room 111", "status": "Available"},
+        {"name": "Study Room 112", "status": "Occupied"},
+        {"name": "Study Room 113", "status": "Needs Attention"},
+        {"name": "Study Room 114", "status": "Available"},
+        {"name": "Study Room 115", "status": "Occupied"}
+      ]
+    }
+  ]
 }

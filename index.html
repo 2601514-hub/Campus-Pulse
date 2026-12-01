@@ -13,22 +13,120 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
-        <h1>Campus Pulse</h1>
-<div class="search-container">
-    <button id="searchToggle">🔍</button>
-    <input type="text" id="searchInput" placeholder="Search buildings or rooms...">
-    <button id="clearSearch">Clear Search</button>
+    <div id="loadingScreen">
+    <h1>Campus Pulse</h1>
+    <p>Loading Campus Information...</p>
+    <div class="loader"></div>
 </div>
-<button id="clearSearch">Clear Search</button>
-        <p>Find a room. Check the lab. Report a problem.</p>
-    </header>
+   <nav class="navbar">
+
+    <div class="logo">Campus Pulse</div>
+
+    <div class="nav-controls">
+        <div class="search-container">
+            <button id="searchToggle">🔍</button>
+            <input type="text" id="searchInput"
+                   placeholder="Search buildings or rooms...">
+            <button id="clearSearch">Clear Search</button>
+        </div>
+
+        <button id="menuToggle">☰</button>
+
+        <button id="themeToggle">☼ Light Mode</button>
+    </div>
+
+    <div class="nav-links">
+        <a href="#map">Campus Map</a>
+        <a href="#buildingDetails">Rooms</a>
+        <a href="#issueForm">Report Issue</a>
+        <a href="#issueList">Reported Issues</a>
+    </div>
+
+<section class="campus-banner">
+    <div class="banner-overlay">
+        <h2>Welcome to Air University</h2>
+        <p>Your Campus, Connected in One Place.</p>
+        <a href="#map" class="hero-button">Explore Campus</a>
+    </div>
+</section>
+
+
+
+<section class="features">
+
+    <div class="feature-card">
+        <h3>🗺️ Campus Map</h3>
+        <p>Find campus buildings and locations easily.</p>
+        <a href="#map">Explore Map</a>
+    </div>
+
+    <div class="feature-card">
+        <h3>🚪 Room Availability</h3>
+        <p>Check which rooms and labs are available.</p>
+        <a href="#buildingDetails">Check Rooms</a>
+    </div>
+
+    <div class="feature-card">
+        <h3>⚠️ Report an Issue</h3>
+        <p>Report campus problems quickly.</p>
+        <a href="#issueForm">Report Now</a>
+    </div>
+
+</section>
+<section class="stats">
+
+    <div class="stat-card">
+        <h2 id="buildingCount">0</h2>
+        <p>Campus Buildings</p>
+    </div>
+
+    <div class="stat-card">
+        <h2 id="roomCount">0</h2>
+        <p>Rooms and Labs</p>
+    </div>
+
+    <div class="stat-card">
+        <h2>24/7</h2>
+        <p>Campus Information</p>
+    </div>
+
+</section>
 
     <main>
         <section class="map-section">
             <h2>Air University Campus Map</h2>
             <p class="note">Demo building markers are approximate. Update their coordinates after checking an official campus map.</p>
-            <div id="map"></div>
+            <div class="map-legend">
+    <h3>Campus Map Guide</h3>
+    <div class="legend-item">
+        <span class="legend-dot"></span>
+        <span>Campus Buildings</span>
+    </div>
+    <p>Click any building marker to view its information.</p>
+</div>
+
+<div id="map"></div>
+<div class="map-highlights">
+
+    <div class="map-highlight-card">
+        <span>📍</span>
+        <h3>Explore Buildings</h3>
+        <p>Find important campus locations.</p>
+    </div>
+
+    <div class="map-highlight-card">
+        <span>🏢</span>
+        <h3>Building Details</h3>
+        <p>Click markers to view information.</p>
+    </div>
+
+    <div class="map-highlight-card">
+        <span>🚪</span>
+        <h3>Room Availability</h3>
+        <p>Check available rooms and labs.</p>
+    </div>
+
+</div>
         </section>
 
         <section class="details-section">
@@ -56,8 +154,8 @@
 
                 <button type="submit">Submit Report</button>
             </form>
-
-            <h2>Admin Controls (Demo)</h2>
+            <div id="adminPanel"></div>
+            <h2>Admin Controls</h2>
             <p class="note">Choose a room and change its status. This is a simple demonstration panel, not a secure login system.</p>
             <form id="adminForm">
                 <label for="adminBuilding">Building</label>
@@ -78,18 +176,42 @@
                 </select>
 
                 <button type="submit">Update Status</button>
+                </div>
             </form>
 
-            <h2>Reported Issues</h2>
-            <div id="issueList">
-                <p>No issues reported yet.</p>
-            </div>
+            <div id="reportedPanel">
+
+    <h2>Reported Issues</h2>
+
+    <div id="issueList">
+        <p>No issues reported yet.</p>
+    </div>
+
+</div>
         </section>
+        <section class="features">
+
+    
     </main>
 
-    <footer>
-        <p>Campus Pulse | Student project demo</p>
-    </footer>
+    <footer class="footer">
+
+    <h2>Campus Pulse</h2>
+
+    <p>Your campus, your information, all in one place.</p>
+
+    <div class="footer-links">
+        <a href="#map">Campus Map</a>
+        <a href="#buildingDetails">Rooms</a>
+        <a href="#issueForm">Report Issue</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 Campus Pulse | Student Project
+    </p>
+
+</footer>
+<button id="backToTop">↑ Back to Top</button>
 
     <!-- Leaflet JavaScript library -->
     <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>

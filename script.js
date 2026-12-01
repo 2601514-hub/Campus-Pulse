@@ -5,19 +5,38 @@ let buildings = [];
 let issues = [];
 
 // Load saved information, or use the sample data file.
-async function loadData() {
-    let savedBuildings = localStorage.getItem("campusBuildings");
 
-    if (savedBuildings) {
-        buildings = JSON.parse(savedBuildings);
-    } else {
-        let response = await fetch("data.json");
-        let data = await response.json();
-        buildings = data.buildings;
-        saveBuildings();
-    }
+async function loadData() {
+    let response = await fetch("data.json");
+    let data = await response.json();
+
+    let savedBuildings = JSON.parse(
+        localStorage.getItem("campusBuildings") || "[]"
+    );
+
+    buildings = data.buildings.map(function(newBuilding) {
+        let savedBuilding = savedBuildings.find(function(oldBuilding) {
+            return oldBuilding.name === newBuilding.name;
+        });
+
+        if (savedBuilding) {
+            newBuilding.rooms = newBuilding.rooms.map(function(newRoom) {
+                let savedRoom = savedBuilding.rooms.find(function(oldRoom) {
+                    return oldRoom.name === newRoom.name;
+                });
+
+                return savedRoom || newRoom;
+            });
+        }
+
+        return newBuilding;
+    });
+
+    saveBuildings();
+    updateStatistics();
 
     let savedIssues = localStorage.getItem("campusIssues");
+
     if (savedIssues) {
         issues = JSON.parse(savedIssues);
     }
@@ -25,8 +44,9 @@ async function loadData() {
     showBuildingsOnMap();
     fillBuildingLists();
     showIssues();
-}
 
+    document.getElementById("loadingScreen").classList.add("hide");
+}
 // Save building information in the browser.
 function saveBuildings() {
     localStorage.setItem("campusBuildings", JSON.stringify(buildings));
@@ -268,6 +288,69 @@ document.getElementById("searchToggle").addEventListener("click", function() {
         search.value = "";
     }
 });
+document.getElementById("menuToggle").addEventListener("click", function() {
+    document.querySelector(".nav-links").classList.toggle("show");
+});
 
 // Start the website.
 loadData();
+document.getElementById("backToTop").addEventListener("click", function() {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+let themeButton = document.getElementById("themeToggle");
+
+if (localStorage.getItem("theme") === "light") {
+    document.body.classList.add("light-mode");
+    themeButton.innerHTML = "🌙 Dark Mode";
+}
+
+themeButton.addEventListener("click", function() {
+    document.body.classList.toggle("light-mode");
+
+    if (document.body.classList.contains("light-mode")) {
+        localStorage.setItem("theme", "light");
+        this.innerHTML = "🌙 Dark Mode";
+    } else {
+        localStorage.setItem("theme", "dark");
+        this.innerHTML = "☀️ Light Mode";
+    }
+});
+let navLinks = document.querySelectorAll(".nav-links a");
+
+function updateActiveLink() {
+    let currentLink = navLinks[0];
+
+    navLinks.forEach(function(link) {
+        let section = document.querySelector(link.getAttribute("href"));
+
+        if (section && section.offsetTop <= window.scrollY + 180) {
+            currentLink = link;
+        }
+    });
+
+    navLinks.forEach(function(link) {
+        link.classList.remove("active");
+    });
+
+    currentLink.classList.add("active");
+}
+
+window.addEventListener("scroll", updateActiveLink);
+
+updateActiveLink();
+function updateStatistics() {
+    let totalBuildings = buildings.length;
+
+    let totalRooms = 0;
+
+    buildings.forEach(function(building) {
+        totalRooms += building.rooms.length;
+    });
+
+    document.getElementById("buildingCount").textContent = totalBuildings;
+
+    document.getElementById("roomCount").textContent = totalRooms;
+}
